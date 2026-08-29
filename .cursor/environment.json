@@ -1,0 +1,10 @@
+{
+  "name": "luandersonlemos profile",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": "npm run dev"
+    }
+  ]
+}
